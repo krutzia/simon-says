@@ -5,6 +5,16 @@ Test your memory skills by repeating the color sequence that Simon shows you —
 
 ---
 
+## 🖼️ Preview
+
+A quick look at the **Simon Says gameplay interface** — clean, colorful, and responsive!  
+
+![Simon Says Game Preview]
+
+<img width="877" height="685" alt="Image" src="https://github.com/user-attachments/assets/d7b21c63-3e55-4162-b864-6f64835e46c6" />
+
+---
+
 ## 🚀 Features
 
 - 🔹 Classic *Simon Says* gameplay  
@@ -55,3 +65,10 @@ Test your memory skills by repeating the color sequence that Simon shows you —
    ## 🌐 Play Here
 
 👉 **[Play Simon Says Now](https://krutzia.github.io/simon-says/)**
+
+---
+
+## 👩‍💻 Author
+
+Created with ❤️ by **Kashish**  
+[GitHub](https://github.com/krutzia)
